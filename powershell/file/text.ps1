@@ -1,0 +1,1 @@
+New-Item -Path "C:\Users\rajiv\Desktop\code\Powershell\file\myfile.txt" -ItemType File
